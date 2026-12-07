@@ -106,6 +106,12 @@ run.dumbPaintTool.sh
 python3 tests/t.ui/test.ui.018.TextEdit.03.Pygments.py README.md
 ```
 
+See how `+` and `|` combine foreground and background colors in the [color example](https://github.com/ceccopierangiolieugenio/pyTermTk/blob/main/tests/t.draw/test.draw.009.colorMix.py).
+
+Run it now, within your browser:
+
+[![Run the color example on env.now](https://env.now/badges/run-now.svg)](https://env.now/bash+python/gh/ceccopierangiolieugenio/pyTermTk?entrypoint=tests/t.draw/test.draw.009.colorMix.py)
+
 ---
 
 ## Projects using [pyTermTk](https://github.com/ceccopierangiolieugenio/pyTermTk)
